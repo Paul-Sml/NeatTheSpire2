@@ -1,0 +1,5 @@
+{
+  "NEATTHESPIRE2-SHARPEN_POWER.description": "Whenever you play an Attack, increase its damage",
+  "NEATTHESPIRE2-SHARPEN_POWER.smartDescription": "Whenever you play an Attack, increase its damage by [blue]{Amount:abs()}[/blue].",
+  "NEATTHESPIRE2-SHARPEN_POWER.title": "Sharpen"
+}
