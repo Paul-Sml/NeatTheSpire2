@@ -2,6 +2,7 @@
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.CardPools;
@@ -16,7 +17,12 @@ public class Recruit() : NeatTheSpire2Card(0,
     TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
-    
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [
+        HoverTipFactory.FromCard<MinionStrike>(),
+        HoverTipFactory.FromCard<MinionDiveBomb>(),
+        HoverTipFactory.FromCard<MinionSacrifice>()
+    ];
+
     public override int CanonicalStarCost => 2;
     
     protected override async Task OnPlay(

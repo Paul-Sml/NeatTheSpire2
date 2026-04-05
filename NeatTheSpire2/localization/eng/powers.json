@@ -1,5 +1,9 @@
 {
-  "NEATTHESPIRE2-SHARPEN_POWER.description": "Whenever you play an Attack, increase its damage",
+  "NEATTHESPIRE2-SHARPEN_POWER.description": "Whenever you play an Attack, increase its damage.",
   "NEATTHESPIRE2-SHARPEN_POWER.smartDescription": "Whenever you play an Attack, increase its damage by [blue]{Amount:abs()}[/blue].",
-  "NEATTHESPIRE2-SHARPEN_POWER.title": "Sharpen"
+  "NEATTHESPIRE2-SHARPEN_POWER.title": "Sharpen",
+  
+  "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.description": "Lose [gold]Energy[/gold] next turn.",
+  "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.smartDescription": "Lose [blue]{Amount}[/blue] {energyPrefix:energyIcons(1)} next turn.",
+  "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.title": "Lose Energy Next Turn"
 }

@@ -1,3 +1,18 @@
 {
   
+  "NEATTHESPIRE2-BLOODY_CLAWS.description": "At the end of combat, heal twice the HP lost on the last turn.",
+  "NEATTHESPIRE2-BLOODY_CLAWS.flavor": "Sliding your fingers into it immediately makes you see red.",
+  "NEATTHESPIRE2-BLOODY_CLAWS.title": "Bloody Claws",
+
+  "NEATTHESPIRE2-ICE_CUBE.description": "Upon pickup, [gold]Enchant[/gold] a card with [purple]Slippery[/purple].",
+  "NEATTHESPIRE2-ICE_CUBE.flavor": "It would be better off stored in a bottle.",
+  "NEATTHESPIRE2-ICE_CUBE.title": "Ice Cube",
+
+  "NEATTHESPIRE2-SHARP_KEYCHAIN.description": "At the start of each combat, add [blue]{Cards}[/blue] [gold]{Cards:plural:Keychain Blade|Keychain Blades}[/gold] into your [gold]Hand[/gold].",
+  "NEATTHESPIRE2-SHARP_KEYCHAIN.flavor": "A small souvenir.",
+  "NEATTHESPIRE2-SHARP_KEYCHAIN.title": "Sharp Keychain",
+  
+  "NEATTHESPIRE2-FIREWALL.description": "[gold]Exhaust[/gold] the first Status card you generate each combat.",
+  "NEATTHESPIRE2-FIREWALL.flavor": "It was supposed to be figurative...",
+  "NEATTHESPIRE2-FIREWALL.title": "Firewall"
 }

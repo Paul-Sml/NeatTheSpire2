@@ -60,6 +60,9 @@
 
   "NEATTHESPIRE2-SAVINGS.description": "Gain {Stars:diff()} {singleStarIcon}.\nWhenever you draw this card, increase its star gain amount by {StarIncrease:diff()} this combat.",
   "NEATTHESPIRE2-SAVINGS.title": "Savings",
+  
+  "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.description": "Add [gold]{IfUpgraded:show:Giant Rock+|Giant Rock}[/gold], [gold]{IfUpgraded:show:Shiv+|Shiv}[/gold], [gold]{IfUpgraded:show:Soul+|Soul}[/gold] and [gold]Dazed[/gold] into your [gold]Hand[/gold].",
+  "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.title": "Power of Friendship",
 
   
 
@@ -101,10 +104,18 @@
   
   "NEATTHESPIRE2-TWIN_CLAW.description": "Deal {Damage:diff()} damage twice.\nIncrease the damage of ALL Claw cards by {Increase:diff()} this combat.",
   "NEATTHESPIRE2-TWIN_CLAW.title": "Twin Claw",
+  
+  "NEATTHESPIRE2-DECONSTRUCT.description": "Remove all [gold]Artifact[/gold] from the enemy.\nDeal {Damage:diff()} damage.\nNext turn, lose {Energy:energyIcons()}.",
+  "NEATTHESPIRE2-DECONSTRUCT.title": "Deconstruct",
 
   "NEATTHESPIRE2-SCIENCE_CURIOSITY.description": "[gold]Channel[/gold] 1 [gold]Plasma[/gold].\n[gold]Channel[/gold] 1 [gold]Magnetic[/gold].\n Lose 1 [gold]Focus[/gold].",
   "NEATTHESPIRE2-SCIENCE_CURIOSITY.title": "Science Curiosity",
   
   "NEATTHESPIRE2-IONIZE.description": "ALL other players\n[gold]Channel[/gold] 1 [gold]Magnetic[/gold].",
-  "NEATTHESPIRE2-IONIZE.title": "Ionize"
+  "NEATTHESPIRE2-IONIZE.title": "Ionize",
+
+  
+
+  "NEATTHESPIRE2-KEYCHAIN_BLADE.description": "Deal {Damage:diff()} damage.\nGains half the damage from Forge.",
+  "NEATTHESPIRE2-KEYCHAIN_BLADE.title": "Keychain Blade"
 }
