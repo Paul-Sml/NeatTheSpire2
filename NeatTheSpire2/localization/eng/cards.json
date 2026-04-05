@@ -63,6 +63,9 @@
   
   "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.description": "Add [gold]{IfUpgraded:show:Giant Rock+|Giant Rock}[/gold], [gold]{IfUpgraded:show:Shiv+|Shiv}[/gold], [gold]{IfUpgraded:show:Soul+|Soul}[/gold] and [gold]Dazed[/gold] into your [gold]Hand[/gold].",
   "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.title": "Power of Friendship",
+  
+  "NEATTHESPIRE2-TAXES.description": "Steal {Energy:energyIcons()} from ALL other players.\nDraw {Cards:diff()} cards.",
+  "NEATTHESPIRE2-TAXES.title": "Taxes",
 
   
 

@@ -31,7 +31,7 @@ public class Ionize() : NeatTheSpire2Card(1,
         CardPlay cardPlay)
     {
         IEnumerable<Creature> enumerable = from c in base.CombatState.GetTeammatesOf(base.Owner.Creature)
-            where c != null && c.IsAlive && c.IsPlayer
+            where c != null && c.IsAlive && c.IsPlayer && c != base.Owner.Creature
             select c;
         foreach (Creature item in enumerable)
         {

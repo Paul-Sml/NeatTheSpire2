@@ -32,12 +32,12 @@ public class Reincarnate() : NeatTheSpire2Card(0,
         }
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
         IEnumerable<Creature> enumerable = from c in base.CombatState.GetTeammatesOf(base.Owner.Creature)
-            where c != null && c.IsAlive && c.IsPlayer
+            where c != null && c.IsAlive && c.IsPlayer && c != base.Owner.Creature
             select c;
         foreach (Creature item in enumerable)
         {
             CardModel card = cardModel.CreateClone();
-            card.Owner = item.Player;
+            card._owner = item.Player;
             await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, addedByPlayer: true);
         }
     }
