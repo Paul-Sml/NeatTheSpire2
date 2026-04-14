@@ -11,7 +11,7 @@ using MegaCrit.Sts2.Core.ValueProps;
 namespace NeatTheSpire2.NeatTheSpire2Code.Cards.Ironclad;
 
 [Pool(typeof(IroncladCardPool))]
-public class HighPriest() : NeatTheSpire2Card(0,
+public class Firewalking() : NeatTheSpire2Card(0,
     CardType.Skill, CardRarity.Uncommon,
     TargetType.Self)
 {

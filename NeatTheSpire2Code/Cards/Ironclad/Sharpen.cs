@@ -14,14 +14,14 @@ public class Sharpen() : NeatTheSpire2Card(1,
     CardType.Power, CardRarity.Uncommon,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar(SHARPEN_POWER,4m)];
-    const String SHARPEN_POWER = "Sharpen";
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DynamicVar(SHARPEN_POWER,5m)];
+    private const string SHARPEN_POWER = "Sharpen";
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
-        await PowerCmd.Apply<SharpenPower>(base.Owner.Creature, base.DynamicVars[SHARPEN_POWER].BaseValue, base.Owner.Creature, this);
+        await PowerCmd.Apply<SharpenPower>(base.Owner.Creature, base.DynamicVars[SHARPEN_POWER].IntValue, base.Owner.Creature, this);
     }
 
     protected override void OnUpgrade()

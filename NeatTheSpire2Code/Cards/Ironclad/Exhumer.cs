@@ -12,10 +12,24 @@ using NeatTheSpire2.NeatTheSpire2Code.Cards;
 namespace NeatTheSpire2.NeatTheSpire2Code.Cards.Ironclad;
 
 [Pool(typeof(IroncladCardPool))]
-public class Exhumer() : NeatTheSpire2Card(2,
+public class Exhumer() : NeatTheSpire2Card(1,
     CardType.Skill, CardRarity.Rare,
     TargetType.Self)
 {
+    private int _timesPlayedThisCombat;
+    private int TimesPlayedThisCombat
+    {
+        get
+        {
+            return _timesPlayedThisCombat;
+        }
+        set
+        {
+            AssertMutable();
+            _timesPlayedThisCombat = value;
+        }
+    }
+    
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Exhaust)];
 
@@ -33,6 +47,9 @@ public class Exhumer() : NeatTheSpire2Card(2,
         {
             await CardCmd.AutoPlay(choiceContext, cardModel, null);
         }
+        
+        TimesPlayedThisCombat++;
+        base.EnergyCost.AddThisCombat(1);
     }
 
     protected override void OnUpgrade()

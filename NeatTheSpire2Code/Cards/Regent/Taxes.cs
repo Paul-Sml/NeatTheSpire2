@@ -28,10 +28,13 @@ public class Taxes() : NeatTheSpire2Card(0,
             select c;
         foreach (Creature item in enumerable)
         {
-            if (item.Player.PlayerCombatState.Energy > 0)
+            for (int i = 0; i < DynamicVars.Energy.IntValue; i++)
             {
-                await PlayerCmd.LoseEnergy(base.DynamicVars.Energy.IntValue, item.Player);
-                await PlayerCmd.GainEnergy(base.DynamicVars.Energy.IntValue, Owner);
+                if (item.Player.PlayerCombatState.Energy > 0)
+                {
+                    await PlayerCmd.LoseEnergy(base.DynamicVars.Energy.IntValue, item.Player);
+                    await PlayerCmd.GainEnergy(base.DynamicVars.Energy.IntValue, Owner);
+                }
             }
         }
         await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);

@@ -1,20 +1,17 @@
 {
-  "NEATTHESPIRE2-UNBURDEN.description": "Deal {Damage:diff()} damage.",
-  "NEATTHESPIRE2-UNBURDEN.title": "Unburden",
-  
   "NEATTHESPIRE2-WILDER_STRIKE.description": "Deal {Damage:diff()} damage.\nShuffle a [gold]Dazed[/gold] into your [gold]draw pile[/gold].",
   "NEATTHESPIRE2-WILDER_STRIKE.title": "Wilder Strike",
 
-  "NEATTHESPIRE2-HIGH_PRIEST.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf this card is [gold]Exhausted[/gold], add 2 copies of it to your hand.",
-  "NEATTHESPIRE2-HIGH_PRIEST.title": "High Priest",
+  "NEATTHESPIRE2-FIREWALKING.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf this card is [gold]Exhausted[/gold], add 2 copies of it to your hand.",
+  "NEATTHESPIRE2-FIREWALKING.title": "Firewalking",
   
-  "NEATTHESPIRE2-PERSEVERANCE.description": "Gain {Block:diff()} [gold]Block[/gold].\nAdd a [gold]Dazed[/gold] into your [gold]Draw Pile[/gold], [gold]Hand[/gold], and [gold]Discard Pile[/gold].",
-  "NEATTHESPIRE2-PERSEVERANCE.title": "Perseverance",
+  "NEATTHESPIRE2-FLAME_BLOW.description": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nDraw {Cards:diff()} {Cards:plural:card|cards}.\nCan be upgraded {Upgrades:diff()} {Upgrades:plural:time|times}.",
+  "NEATTHESPIRE2-FLAME_BLOW.title": "FlameBlow",
 
   "NEATTHESPIRE2-SHARPEN.description": "Whenever you play an Attack, increase its damage by {Sharpen:diff()} this combat.",
   "NEATTHESPIRE2-SHARPEN.title": "Sharpen",
   
-  "NEATTHESPIRE2-EXHUMER.description": "Choose a card in your [gold]Exhaust Pile[/gold] and play it.",
+  "NEATTHESPIRE2-EXHUMER.description": "Choose a card in your [gold]Exhaust Pile[/gold] and play it.\nIncrease this card's cost by {energyPrefix:energyIcons(1)} this combat.",
   "NEATTHESPIRE2-EXHUMER.selectionScreenPrompt": "Select a card to play.",
   "NEATTHESPIRE2-EXHUMER.title": "Exhumer",
 
@@ -26,11 +23,11 @@
 
 
 
-  "NEATTHESPIRE2-CAPOEIRA.description": "Deal {Damage:diff()} damage.\nGain {DexterityPower:diff()} [gold]Dexterity[/gold] this turn.",
-  "NEATTHESPIRE2-CAPOEIRA.title": "Capoeira",
-
-  "NEATTHESPIRE2-TAKE_OUT.description": "Deal {Damage:diff()} damage to the left-most and right-most enemies.",
-  "NEATTHESPIRE2-TAKE_OUT.title": "Take Out",
+  "NEATTHESPIRE2-URCHIN_CLOAK.description": "Gain {Block:diff()} [gold]Block[/gold].\nGain {Thorns:diff()} [gold]Thorns[/gold] this turn.",
+  "NEATTHESPIRE2-URCHIN_CLOAK.title": "Urchin Cloak",
+  
+  "NEATTHESPIRE2-DROPLETS.description": "Whenever you play a 0{energyPrefix:energyIcons(1)} card, apply {Poison_amount:diff()} [gold]Poison[/gold] to a random enemy.",
+  "NEATTHESPIRE2-DROPLETS.title": "Droplets",
   
   "NEATTHESPIRE2-NOXIOUS_CURTAIN.description": "Gain {Block:diff()} [gold]Block[/gold].\nRepeat for each [gold]Poisoned[/gold] enemy.",
   "NEATTHESPIRE2-NOXIOUS_CURTAIN.title": "Noxious Curtain",
@@ -40,9 +37,9 @@
 
   "NEATTHESPIRE2-COORDINATION.description": "Gain {Block:diff()} [gold]Block[/gold].\n Draw that many cards.",
   "NEATTHESPIRE2-COORDINATION.title": "Coordination",
-
-  "NEATTHESPIRE2-GRAND_OPENING.description": "Can only be played if your [gold]Hand[/gold] is full.\nDeal {Damage:diff()} damage to ALL enemies.\n Discard {Cards:diff()} cards.",
-  "NEATTHESPIRE2-GRAND_OPENING.title": "Grande Opening",
+  
+  "NEATTHESPIRE2-DAGGER_FAN.description": "Deal {Damage:diff()} damage to ALL enemies twice.\nReduce this card's cost by 1.",
+  "NEATTHESPIRE2-DAGGER_FAN.title": "Dagger Fan",
 
   "NEATTHESPIRE2-TEAM_PLANNING.description": "ALL players [gold]Retain[/gold] their [gold]Hand[/gold] this turn.",
   "NEATTHESPIRE2-TEAM_PLANNING.title": "Team Planning",
@@ -61,6 +58,9 @@
   "NEATTHESPIRE2-SAVINGS.description": "Gain {Stars:diff()} {singleStarIcon}.\nWhenever you draw this card, increase its star gain amount by {StarIncrease:diff()} this combat.",
   "NEATTHESPIRE2-SAVINGS.title": "Savings",
   
+  "NEATTHESPIRE2-FRUITION.description": "Gain {Stars:diff()} {singleStarIcon}.\nWhenever you [gold]Forge[/gold] or create a card, put this into your [gold]Hand[/gold].",
+  "NEATTHESPIRE2-FRUITION.title": "Fruition",
+  
   "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.description": "Add [gold]{IfUpgraded:show:Giant Rock+|Giant Rock}[/gold], [gold]{IfUpgraded:show:Shiv+|Shiv}[/gold], [gold]{IfUpgraded:show:Soul+|Soul}[/gold] and [gold]Dazed[/gold] into your [gold]Hand[/gold].",
   "NEATTHESPIRE2-POWER_OF_FRIENDSHIP.title": "Power of Friendship",
   
@@ -68,9 +68,6 @@
   "NEATTHESPIRE2-TAXES.title": "Taxes",
 
   
-
-  "NEATTHESPIRE2-DISASSEMBLE.description": "Deal {Damage:diff()} damage.\nIf the enemy has [gold]Doom[/gold], hits twice.",
-  "NEATTHESPIRE2-DISASSEMBLE.title": "Disassemble",
   
   "NEATTHESPIRE2-ENTOMB.description": "Gain {Block:diff()} [gold]Block[/gold].\nChoose 1 of 3 cards in your Draw Pile to put into your [gold]Discard Pile[/gold].",
   "NEATTHESPIRE2-ENTOMB.selectionScreenPrompt": "Select a card to put in your Discard.",
@@ -99,7 +96,7 @@
   "NEATTHESPIRE2-FRAGILE.description": "[gold]Channel[/gold] 1 [gold]Glass[/gold].\nALL enemies lose {StrengthLoss:diff()} [gold]Strength[/gold] this turn.",
   "NEATTHESPIRE2-FRAGILE.title": "Fragile",
   
-  "NEATTHESPIRE2-MAGNET_RISE.description": "Gain {Block:diff()} [gold]Block[/gold].\n [gold]Channel[/gold] 2 [gold]Magnetic[/gold].\nNext turn, gain {Energy:energyIcons()}.",
+  "NEATTHESPIRE2-MAGNET_RISE.description": "Gain {Block:diff()} [gold]Block[/gold] twice.\n [gold]Channel[/gold] 2 [gold]Magnetic[/gold].",
   "NEATTHESPIRE2-MAGNET_RISE.title": "Magnet Rise",
 
   "NEATTHESPIRE2-POLARIZATION.description": "[gold]Channel[/gold] 1 [gold]Magnetic[/gold].{IfUpgraded:show:\n Trigger the passive ability of Orbs next to [gold]Magnetic[/gold] Orbs.}",
@@ -107,9 +104,9 @@
   
   "NEATTHESPIRE2-TWIN_CLAW.description": "Deal {Damage:diff()} damage twice.\nIncrease the damage of ALL Claw cards by {Increase:diff()} this combat.",
   "NEATTHESPIRE2-TWIN_CLAW.title": "Twin Claw",
-  
-  "NEATTHESPIRE2-DECONSTRUCT.description": "Remove all [gold]Artifact[/gold] from the enemy.\nDeal {Damage:diff()} damage.\nNext turn, lose {Energy:energyIcons()}.",
-  "NEATTHESPIRE2-DECONSTRUCT.title": "Deconstruct",
+
+  "NEATTHESPIRE2-OVERLOAD.description": "Deal {Damage:diff()} damage.\nIncrease this card's damage by {Increase:diff()} and cost by {energyPrefix:energyIcons(1)} this combat.",
+  "NEATTHESPIRE2-OVERLOAD.title": "Overload",
 
   "NEATTHESPIRE2-SCIENCE_CURIOSITY.description": "[gold]Channel[/gold] 1 [gold]Plasma[/gold].\n[gold]Channel[/gold] 1 [gold]Magnetic[/gold].\n Lose 1 [gold]Focus[/gold].",
   "NEATTHESPIRE2-SCIENCE_CURIOSITY.title": "Science Curiosity",

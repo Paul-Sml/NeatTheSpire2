@@ -20,8 +20,7 @@ public class Coordination() : NeatTheSpire2Card(1,
         PlayerChoiceContext choiceContext,
         CardPlay cardPlay)
     {
-        await CreatureCmd.GainBlock(base.Owner.Creature, base.DynamicVars.Block, cardPlay);
-        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Block.IntValue, base.Owner);
+        await CardPileCmd.Draw(choiceContext, await CreatureCmd.GainBlock(base.Owner.Creature, base.DynamicVars.Block, cardPlay), base.Owner);
     }
 
     protected override void OnUpgrade()

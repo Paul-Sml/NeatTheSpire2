@@ -5,5 +5,13 @@
   
   "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.description": "Lose [gold]Energy[/gold] next turn.",
   "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.smartDescription": "Lose [blue]{Amount}[/blue] {energyPrefix:energyIcons(1)} next turn.",
-  "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.title": "Lose Energy Next Turn"
+  "NEATTHESPIRE2-LOSE_ENERGY_NEXT_TURN_POWER.title": "Lose Energy Next Turn",
+  
+  "NEATTHESPIRE2-DROPLETS_POWER.description": "Whenever you play a card that costs 0,\napply 1 [gold]Poison[/gold] to a random enemy.",
+  "NEATTHESPIRE2-DROPLETS_POWER.smartDescription": "Whenever you play a card that costs 0,\napply 1 [gold]Poison[/gold] to a random enemy.",
+  "NEATTHESPIRE2-DROPLETS_POWER.title": "Droplets",
+  
+  "NEATTHESPIRE2-URCHIN_CLOAK_POWER.description": "",
+  "NEATTHESPIRE2-URCHIN_CLOAK_POWER.smartDescription": "",
+  "NEATTHESPIRE2-URCHIN_CLOAK_POWER.title": "Urchin Cloak"
 }

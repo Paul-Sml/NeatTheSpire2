@@ -3,7 +3,7 @@
   "name": "Neat The Spire 2",
   "author": "Diamsword",
   "description": "BETA VERSION\nImprove your Slay the Spire experience with fitting content.",
-  "version": "v0.0.4",
+  "version": "v0.0.5",
   "has_pck": true,
   "has_dll": true,
   "dependencies": ["BaseLib"],
