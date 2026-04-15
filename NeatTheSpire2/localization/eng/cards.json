@@ -5,8 +5,8 @@
   "NEATTHESPIRE2-FIREWALKING.description": "Gain {Block:diff()} [gold]Block[/gold].\nIf this card is [gold]Exhausted[/gold], add 2 copies of it to your hand.",
   "NEATTHESPIRE2-FIREWALKING.title": "Firewalking",
   
-  "NEATTHESPIRE2-FLAME_BLOW.description": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nDraw {Cards:diff()} {Cards:plural:card|cards}.\nCan be upgraded {Upgrades:diff()} {Upgrades:plural:time|times}.",
-  "NEATTHESPIRE2-FLAME_BLOW.title": "FlameBlow",
+  "NEATTHESPIRE2-FLAME_BLOW.description": "Deal {Damage:diff()} damage {Repeat:diff()} times.\nDraw {Cards:diff()} {Cards:plural:card|cards}.{Upgrades_left:cond:<1?|\nCan be upgraded {Upgrades_left:diff()} {Upgrades_left:plural:time|times}.}",
+  "NEATTHESPIRE2-FLAME_BLOW.title": "Flame Blow",
 
   "NEATTHESPIRE2-SHARPEN.description": "Whenever you play an Attack, increase its damage by {Sharpen:diff()} this combat.",
   "NEATTHESPIRE2-SHARPEN.title": "Sharpen",

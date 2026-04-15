@@ -21,10 +21,10 @@ public class PowerOfFriendship() : NeatTheSpire2Card(0,
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
 
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [
-        HoverTipFactory.FromCard<GiantRock>(),
-        HoverTipFactory.FromCard<Shiv>(),
-        HoverTipFactory.FromCard<Soul>(),
-        HoverTipFactory.FromCard<Dazed>()
+        HoverTipFactory.FromCard<GiantRock>(this.IsUpgraded),
+        HoverTipFactory.FromCard<Shiv>(this.IsUpgraded),
+        HoverTipFactory.FromCard<Soul>(this.IsUpgraded),
+        HoverTipFactory.FromCard<Dazed>(this.IsUpgraded)
     ];
 
     public override int CanonicalStarCost => 4;

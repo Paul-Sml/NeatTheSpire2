@@ -18,7 +18,7 @@ public class FlameBlow() : NeatTheSpire2Card(1,
 {
     public override int MaxUpgradeLevel => 3;
 
-    private const string UPGRADES = "Upgrades";
+    private const string UPGRADES = "Upgrades_left";
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new DamageVar(4m, ValueProp.Move),
         new CardsVar(1),

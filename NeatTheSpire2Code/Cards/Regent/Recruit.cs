@@ -18,9 +18,9 @@ public class Recruit() : NeatTheSpire2Card(0,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [
-        HoverTipFactory.FromCard<MinionStrike>(),
-        HoverTipFactory.FromCard<MinionDiveBomb>(),
-        HoverTipFactory.FromCard<MinionSacrifice>()
+        HoverTipFactory.FromCard<MinionStrike>(this.IsUpgraded),
+        HoverTipFactory.FromCard<MinionDiveBomb>(this.IsUpgraded),
+        HoverTipFactory.FromCard<MinionSacrifice>(this.IsUpgraded)
     ];
 
     public override int CanonicalStarCost => 2;
@@ -40,10 +40,5 @@ public class Recruit() : NeatTheSpire2Card(0,
         if (card == null)
             return;
         CardPileAddResult combat = await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, true);
-    }
-
-    protected override void OnUpgrade()
-    {
-
     }
 }

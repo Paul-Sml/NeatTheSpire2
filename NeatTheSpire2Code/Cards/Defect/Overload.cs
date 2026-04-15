@@ -42,7 +42,7 @@ public class Overload() : NeatTheSpire2Card(1,
     
     private const String INCREASE = "Increase";
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DamageVar(10m, ValueProp.Move),
+        new DamageVar(12m, ValueProp.Move),
         new DynamicVar(INCREASE, 20m)
     ];
 

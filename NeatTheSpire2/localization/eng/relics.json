@@ -11,6 +11,10 @@
   "NEATTHESPIRE2-SHARP_KEYCHAIN.description": "At the start of each combat, add [blue]{Cards}[/blue] [gold]{Cards:plural:Keychain Blade|Keychain Blades}[/gold] into your [gold]Hand[/gold].",
   "NEATTHESPIRE2-SHARP_KEYCHAIN.flavor": "A small souvenir.",
   "NEATTHESPIRE2-SHARP_KEYCHAIN.title": "Sharp Keychain",
+
+  "NEATTHESPIRE2-FIR_PIPE.description": "Whenever an [gold]Ethereal[/gold] card is [gold]Exhausted[/gold], gain [blue]{Block}[/blue] [gold]Block[/gold].",
+  "NEATTHESPIRE2-FIR_PIPE.flavor": "Carved in a piece of your coffin's wood.",
+  "NEATTHESPIRE2-FIR_PIPE.title": "Fir Pipe",
   
   "NEATTHESPIRE2-FIREWALL.description": "[gold]Exhaust[/gold] the first Status card you generate each combat.",
   "NEATTHESPIRE2-FIREWALL.flavor": "It was supposed to be figurative...",

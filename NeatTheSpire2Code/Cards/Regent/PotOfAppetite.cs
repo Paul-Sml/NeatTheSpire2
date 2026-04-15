@@ -20,9 +20,9 @@ public class PotOfAppetite() : NeatTheSpire2Card(0,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
         if (base.DynamicVars.Cards.BaseValue > 0)
         {
+            await CardPileCmd.Draw(choiceContext, base.DynamicVars.Cards.BaseValue, base.Owner);
             base.DynamicVars.Cards.BaseValue -= base.DynamicVars[DECREASE].BaseValue;
         }
     }
