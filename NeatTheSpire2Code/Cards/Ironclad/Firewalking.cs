@@ -35,7 +35,7 @@ public class Firewalking() : NeatTheSpire2Card(0,
             {
                 clones.Add(CreateClone());
             }
-            await CardPileCmd.AddGeneratedCardsToCombat(clones, PileType.Hand, addedByPlayer: true);
+            await CardPileCmd.AddGeneratedCardsToCombat(clones, PileType.Hand, base.Owner);
         }
     }
 

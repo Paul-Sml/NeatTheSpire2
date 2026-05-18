@@ -32,7 +32,7 @@ public class Offspring() : NeatTheSpire2Card(1,
         CardModel selectedCard = (await CardSelectCmd.FromHand(prefs: new CardSelectorPrefs(CardSelectorPrefs.TransformSelectionPrompt, 1), context: choiceContext, player: base.Owner, filter: null, source: this)).FirstOrDefault();
         if (selectedCard != null)
         {
-            CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(selectedCard.CreateClone(), PileType.Draw, addedByPlayer: true, CardPilePosition.Top));
+            CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(selectedCard.CreateClone(), PileType.Draw, base.Owner, CardPilePosition.Top));
         }
     }
 

@@ -28,7 +28,7 @@ public class Despair() : NeatTheSpire2Card(1, CardType.Attack, CardRarity.Uncomm
             {
                 if (power.Type == PowerType.Debuff)
                 {
-                    await PowerCmd.ModifyAmount(power, DynamicVars[DEBUFF_INCREASE].BaseValue, Owner.Creature, this);
+                    await PowerCmd.ModifyAmount(choiceContext, power, DynamicVars[DEBUFF_INCREASE].BaseValue, Owner.Creature, this);
                 }
             }
         }

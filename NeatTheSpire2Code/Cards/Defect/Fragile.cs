@@ -37,7 +37,7 @@ public class Fragile() : NeatTheSpire2Card(0,
         await OrbCmd.Channel<GlassOrb>(choiceContext, base.Owner);
         foreach (Creature hittableEnemy in base.CombatState.HittableEnemies)
         {
-            await PowerCmd.Apply<FragilePower>(hittableEnemy, base.DynamicVars[STRENGTH_LOSS].BaseValue, base.Owner.Creature, this);
+            await CommonActions.Apply<FragilePower>(hittableEnemy, this, base.DynamicVars[STRENGTH_LOSS].BaseValue);
         }
     }
 

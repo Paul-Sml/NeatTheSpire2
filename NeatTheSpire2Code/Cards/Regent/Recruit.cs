@@ -39,6 +39,6 @@ public class Recruit() : NeatTheSpire2Card(0,
         CardModel? card = await CardSelectCmd.FromChooseACardScreen(choiceContext, (IReadOnlyList<CardModel>) list, Owner, false);
         if (card == null)
             return;
-        CardPileAddResult combat = await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, true);
+        CardPileAddResult combat = await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, base.Owner);
     }
 }

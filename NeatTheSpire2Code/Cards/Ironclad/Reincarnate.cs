@@ -39,7 +39,7 @@ public class Reincarnate() : NeatTheSpire2Card(0,
         {
             CardModel card = cardModel.CreateClone();
             card._owner = item.Player;
-            await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, addedByPlayer: true);
+            await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, base.Owner);
         }
     }
 

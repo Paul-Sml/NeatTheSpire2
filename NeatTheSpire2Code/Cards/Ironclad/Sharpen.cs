@@ -21,7 +21,7 @@ public class Sharpen() : NeatTheSpire2Card(1,
         CardPlay play)
     {
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
-        await PowerCmd.Apply<SharpenPower>(base.Owner.Creature, base.DynamicVars[SHARPEN_POWER].IntValue, base.Owner.Creature, this);
+        await CommonActions.Apply<SharpenPower>(base.Owner.Creature, this, base.DynamicVars[SHARPEN_POWER].IntValue);
     }
 
     protected override void OnUpgrade()

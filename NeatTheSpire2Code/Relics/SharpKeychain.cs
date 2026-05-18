@@ -23,7 +23,7 @@ public class SharpKeychain() : NeatTheSpire2Relic
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(1)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromCard<KeychainBlade>()];
     
-    public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, CombatState combatState)
+    public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
     {
         if (player == base.Owner && combatState.RoundNumber == 1)
         {
@@ -33,7 +33,7 @@ public class SharpKeychain() : NeatTheSpire2Relic
             {
                 list.Add(base.Owner.Creature.CombatState.CreateCard<KeychainBlade>(base.Owner));
             }
-            await CardPileCmd.AddGeneratedCardsToCombat(list, PileType.Hand, addedByPlayer: true);
+            await CardPileCmd.AddGeneratedCardsToCombat(list, PileType.Hand, base.Owner);
         }
     }
 }

@@ -1,4 +1,5 @@
 ﻿using BaseLib.Abstracts;
+using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -28,7 +29,7 @@ public class DropletsPower : CustomPowerModel
             {
                 Creature target = base.Owner.Player.RunState.Rng.CombatTargets.NextItem(hittableEnemies);
                 Flash();
-                await PowerCmd.Apply<PoisonPower>(target, base.Amount, base.Owner, null);
+                await CommonActions.Apply<PoisonPower>(target, null, base.Amount);
             }
         }
     }

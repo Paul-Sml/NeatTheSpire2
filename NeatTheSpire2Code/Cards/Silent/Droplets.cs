@@ -21,10 +21,11 @@ public class Droplets() : NeatTheSpire2Card(1,
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
-        CardPlay play)
+        CardPlay cardPlay)
     {
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
-        await PowerCmd.Apply<DropletsPower>(base.Owner.Creature, base.DynamicVars[POISON_AMOUNT].BaseValue, base.Owner.Creature, this);
+        await CommonActions.Apply<DropletsPower>(base.Owner.Creature, this, base.DynamicVars[POISON_AMOUNT].BaseValue);
+
     }
 
     protected override void OnUpgrade()

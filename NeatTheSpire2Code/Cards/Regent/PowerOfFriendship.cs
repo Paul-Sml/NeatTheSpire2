@@ -45,7 +45,7 @@ public class PowerOfFriendship() : NeatTheSpire2Card(0,
         }
         foreach (CardModel item in cards)
         {
-            await CardPileCmd.AddGeneratedCardToCombat(item, PileType.Hand, addedByPlayer: true);
+            await CardPileCmd.AddGeneratedCardToCombat(item, PileType.Hand, base.Owner);
         }
     }
 

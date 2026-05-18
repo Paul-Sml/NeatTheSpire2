@@ -27,7 +27,7 @@ public class TeamPlanning() : NeatTheSpire2Card(1,
         IEnumerable<Creature> enumerable = base.CombatState.PlayerCreatures.Where((Creature c) => c?.IsAlive ?? false).ToList();
         foreach (Creature item in enumerable)
         {
-            await PowerCmd.Apply<RetainHandPower>(item.Player.Creature, 1m, base.Owner.Creature, this);
+            await CommonActions.Apply<RetainHandPower>(item.Player.Creature, this, 1m);
         }
     }
 

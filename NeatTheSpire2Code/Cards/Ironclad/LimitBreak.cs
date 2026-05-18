@@ -27,7 +27,7 @@ public class LimitBreak() : NeatTheSpire2Card(1,
         int num = (Owner != null ? Owner.Creature.GetPowerAmount<StrengthPower>() : 0);
         if (num > 0)
         {
-            await PowerCmd.Apply<StrengthPower>(Owner.Creature, num, base.Owner.Creature, this);
+            await CommonActions.Apply<StrengthPower>(base.Owner.Creature, this, num);
         }
     }
 

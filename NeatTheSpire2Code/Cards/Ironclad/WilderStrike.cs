@@ -33,7 +33,7 @@ public class WilderStrike() : NeatTheSpire2Card(1,
             .Execute(choiceContext);
 
         CardModel card = base.CombatState.CreateCard<Dazed>(base.Owner);
-        CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Draw, addedByPlayer: true));
+        CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Draw, base.Owner));
         await Cmd.Wait(0.5f);
     }
 

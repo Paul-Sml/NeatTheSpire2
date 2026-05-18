@@ -28,7 +28,7 @@ public class UrchinCloak() : NeatTheSpire2Card(1,
     {
         await CreatureCmd.TriggerAnim(Owner.Creature, "Cast", Owner.Character.CastAnimDelay);
         await CreatureCmd.GainBlock(base.Owner.Creature, base.DynamicVars.Block, cardPlay);
-        await PowerCmd.Apply<UrchinCloakPower>(base.Owner.Creature, base.DynamicVars[THORNS_POWER].IntValue, base.Owner.Creature, this);
+        await CommonActions.Apply<UrchinCloakPower>(base.Owner.Creature, this, base.DynamicVars[THORNS_POWER].IntValue);
     }
 
     protected override void OnUpgrade()

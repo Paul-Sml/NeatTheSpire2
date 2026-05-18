@@ -33,11 +33,11 @@ public class Fruition() : NeatTheSpire2Card(0,
         await CardPileCmd.Add(this, PileType.Hand);
     }
 
-    public override async Task AfterCardGeneratedForCombat(CardModel card, bool addedByPlayer)
+    public override async Task AfterCardGeneratedForCombat(CardModel card, Player? creator)
     {
         await CardPileCmd.Add(this, PileType.Hand);
     }
-
+    
     protected override void OnUpgrade()
     {
         base.DynamicVars.Stars.UpgradeValueBy(1m);

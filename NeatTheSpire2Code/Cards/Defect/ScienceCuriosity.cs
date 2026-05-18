@@ -25,7 +25,7 @@ public class ScienceCuriosity() : NeatTheSpire2Card(2,
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
         await OrbCmd.Channel<PlasmaOrb>(choiceContext, base.Owner);
         await OrbCmd.Channel<MagneticOrb>(choiceContext, base.Owner);
-        await PowerCmd.Apply<FocusPower>(base.Owner.Creature, -1, base.Owner.Creature, this);
+        await CommonActions.Apply<FocusPower>(base.Owner.Creature, this, -1);
     }
 
     protected override void OnUpgrade()

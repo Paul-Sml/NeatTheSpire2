@@ -27,8 +27,9 @@ public class CalciumTransfer() : NeatTheSpire2Card(1,
         ArgumentNullException.ThrowIfNull(cardPlay.Target, "cardPlay.Target");
         decimal baseValue = base.DynamicVars.Strength.BaseValue;
         await CreatureCmd.TriggerAnim(base.Owner.Creature, "Cast", base.Owner.Character.CastAnimDelay);
-        await PowerCmd.Apply<StrengthPower>(base.Owner.Creature, -baseValue, base.Owner.Creature, this);
-        await PowerCmd.Apply<StrengthPower>(cardPlay.Target, baseValue, base.Owner.Creature, this);
+            
+        await CommonActions.Apply<StrengthPower>(base.Owner.Creature, this, -baseValue);
+        await CommonActions.Apply<StrengthPower>(cardPlay.Target, this, baseValue);
     }
 
     protected override void OnUpgrade()

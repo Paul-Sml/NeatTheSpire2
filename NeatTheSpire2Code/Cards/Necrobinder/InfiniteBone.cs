@@ -27,7 +27,7 @@ public class InfiniteBone() : NeatTheSpire2Card(2,
         await OstyCmd.Summon(choiceContext, base.Owner, base.DynamicVars.Summon.BaseValue, this);
     }
     
-    public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, CombatState combatState)
+    public override async Task BeforeHandDraw(Player player, PlayerChoiceContext choiceContext, ICombatState combatState)
     {
         CardPile? pile = base.Pile;
         if (pile != null && (pile.Type == PileType.Exhaust || pile.Type == PileType.Discard) && player == base.Owner)
@@ -35,6 +35,8 @@ public class InfiniteBone() : NeatTheSpire2Card(2,
             await CardCmd.AutoPlay(choiceContext, this, null);
         }
     }
+    
+
     protected override void OnUpgrade()
     {
         base.DynamicVars.Summon.UpgradeValueBy(2m);

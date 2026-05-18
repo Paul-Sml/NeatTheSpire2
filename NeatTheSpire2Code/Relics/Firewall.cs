@@ -1,6 +1,7 @@
 ﻿using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -36,15 +37,15 @@ public class Firewall() : NeatTheSpire2Relic
         }
     }
     
-    public override Task AfterCardGeneratedForCombat(CardModel card, bool addedByPlayer)
+    public override Task AfterCardGeneratedForCombat(CardModel card, Player? creator)
     {
-        if (!UsedThisCombat && addedByPlayer && card.Type == CardType.Status)
+        if (!UsedThisCombat && creator != null && card.Type == CardType.Status)
         {
             Flash();
             UsedThisCombat = true;
             CardCmd.Exhaust(null ,card);
         }
-        return base.AfterCardGeneratedForCombat(card, addedByPlayer);
+        return base.AfterCardGeneratedForCombat(card, creator);
     }
 
     public override Task AfterCombatEnd(CombatRoom _)
