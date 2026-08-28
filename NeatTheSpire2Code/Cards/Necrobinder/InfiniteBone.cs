@@ -15,7 +15,7 @@ public class InfiniteBone() : NeatTheSpire2Card(2,
     CardType.Skill, CardRarity.Rare,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new SummonVar(6m)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new SummonVar(5m)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Retain];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.Static(StaticHoverTip.SummonDynamic, base.DynamicVars.Summon)];
 

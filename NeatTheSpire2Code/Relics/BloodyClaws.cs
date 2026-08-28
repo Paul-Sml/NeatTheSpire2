@@ -55,7 +55,7 @@ public class BloodyClaws() : NeatTheSpire2Relic
         return Task.CompletedTask;
     }
 
-    public override Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, ICombatState combatState)
+    public override Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
     {
         if (side != CombatSide.Player)
         {
@@ -66,6 +66,7 @@ public class BloodyClaws() : NeatTheSpire2Relic
         return Task.CompletedTask;
     }
     
+
     public override async Task AfterCombatVictoryEarly(CombatRoom _)
     {
         if (!base.Owner.Creature.IsDead)

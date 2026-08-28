@@ -27,7 +27,7 @@ public class PowerOfFriendship() : NeatTheSpire2Card(0,
         HoverTipFactory.FromCard<Dazed>(this.IsUpgraded)
     ];
 
-    public override int CanonicalStarCost => 4;
+    public override int CanonicalStarCost => 3;
     
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

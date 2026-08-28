@@ -53,6 +53,6 @@ public class HeavyLifting() : NeatTheSpire2Card(1,
 
     protected override void OnUpgrade()
     {
-
+        base.DynamicVars.OstyDamage.UpgradeValueBy(2m);
     }
 }

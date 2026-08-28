@@ -80,6 +80,14 @@
     </ItemGroup>
 
     <ItemGroup>
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\ancients.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\cards.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\card_keywords.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\enchantments.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\orbs.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\powers.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\relics.json" />
+        <AdditionalFiles Include="NeatTheSpire2\localization\eng\static_hover_tips.json" />
         <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.0.9" PrivateAssets="All" />
         <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="All"/>
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="*"/>
@@ -100,14 +108,125 @@
     <ItemGroup>
         <None Include=".gitignore"/>
         <None Include="NeatTheSpire2.json"/>
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\calcium_transfer.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\calcium_transfer.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\capoeira.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\capoeira.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\card.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\card.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\coordination.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\coordination.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\dagger_fan.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\dagger_fan.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\deconstruct.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\despair.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\despair.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\disassemble.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\disassemble.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\droplets.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\droplets.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\entomb.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\entomb.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\etherearium.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\etherearium.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\exhumer.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\exhumer.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\firewalking.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\firewalking.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\flame_blow.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\flame_blow.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\fragile.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\fragile.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\fruition.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\fruition.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\grand_opening.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\heavy_lifting.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\heavy_lifting.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\highpriest.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\high_priest.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\infinite_bone.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\infinite_bone.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\ionize.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\ionize.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\keychain_blade.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\keychain_blade.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\limit_break.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\limit_break.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\magnet_rise.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\magnet_rise.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\noxious_curtain.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\noxious_curtain.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\offspring.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\offspring.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\overload.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\overload.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\perseverance.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\perseverance.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\polarization.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\polarization.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\pot_of_appetite.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\pot_of_appetite.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\power_of_friendship.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\power_of_friendship.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\recruit.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\recruit.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\reincarnate.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\reincarnate.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\remnant.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\remnant.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\savings.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\savings.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\science_curiosity.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\science_curiosity.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\sharpen.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\sharpen.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\shred.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\shred.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\take_out.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\take_out.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\taxes.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\taxes.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\team_planning.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\team_planning.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\twin_claw.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\twin_claw.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\unburden.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\urchin_cloak.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\urchin_cloak.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\wilder_strike.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\big\wilder_strike.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\card.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\card_portraits\card.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\orbs\MagneticOrbBlue.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\orbs\MagneticOrbBlue.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\orbs\MagneticOrbRed.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\orbs\MagneticOrbRed.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\powers\big\power.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\powers\big\power.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\powers\power.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\powers\power.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\bloody_claws.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\bloody_claws.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\firewall.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\firewall.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\ice_cube.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\ice_cube.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\relic.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\big\relic.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\bloody_claws.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\bloody_claws.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\firewall.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\firewall.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\ice_cube.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\ice_cube.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\relic.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\relic.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\relic_outline.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\images\relics\relic_outline.png.import" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\mod_image.png" />
+        <None Include="NeatTheSpire2Code\Cards\Necrobinder\NeatTheSpire2\mod_image.png.import" />
         <None Include="project.godot"/>
         <None Include="NeatTheSpire2/**"/>
-    </ItemGroup>
-
-    <ItemGroup>
-        <Folder Include="NeatTheSpire2\images\card_portraits\big\"/>
-        <Folder Include="NeatTheSpire2\images\powers\big\"/>
-        <Folder Include="NeatTheSpire2\images\relics\big\"/>
     </ItemGroup>
 
     <Target Name="CheckDependencyPaths">
